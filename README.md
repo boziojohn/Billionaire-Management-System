@@ -14,7 +14,7 @@ Explore and visualize billionaire wealth! A C program to read, filter, and displ
 Analyze and explore data about the world's billionaires! This C program allows you to read a dataset of billionaires, filter by different parameters, and display key statistics in an easy-to-read format.
 
 ## Features
-- Load billionaire data from text files
+- Load billionaire data from text files or .csv files
 - Filter by wealth, country, or industry
 - Display statistics and summaries
 - Simple terminal-based interface
